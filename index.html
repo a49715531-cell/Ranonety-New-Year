@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1e9">
+  <meta name="description" content="A New Year, A New Chapter, With You. A love story for Ranonety.">
+  <title>Ranonety — A New Year, A New Chapter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="is-locked">
+  <section class="password-gate" id="password-gate" aria-labelledby="password-title">
+    <div class="password-card">
+      <span class="password-ornament" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path d="M16 26s-11-6.7-11-14a6 6 0 0 1 11-3 6 6 0 0 1 11 3c0 7.3-11 14-11 14Z"/></svg>
+      </span>
+      <p class="eyebrow password-eyebrow">A private little page</p>
+      <h1 id="password-title">A Little Secret For You <span aria-hidden="true">🤍</span></h1>
+      <p class="password-subtitle">Some beautiful memories are just for you.</p>
+      <p class="password-arabic" lang="ar" dir="rtl">وبما إن الحكاية دي ليكي إنتِ، لازم تدخلي بكلمة السر.</p>
+      <form class="password-form" id="password-form">
+        <label class="password-label" for="story-password">Your password</label>
+        <div class="password-field">
+          <input id="story-password" name="password" type="password" placeholder="Enter the password" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="password-error">
+          <button class="password-visibility" type="button" aria-label="Show password" aria-pressed="false">
+            <svg class="eye-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.4 6.5-9.5 6.5S2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="2.7"/></svg>
+            <svg class="eye-closed" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 3 18 18M10.6 5.7c.5-.1.9-.2 1.4-.2 6.1 0 9.5 6.5 9.5 6.5a15 15 0 0 1-2.7 3.4M6.2 6.3C3.8 8 2.5 12 2.5 12s3.4 6.5 9.5 6.5c1.2 0 2.3-.3 3.2-.7"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>
+          </button>
+        </div>
+        <p class="password-error" id="password-error" role="status" aria-live="polite" hidden>Oops! Try again, my love 🤍</p>
+        <button class="unlock-button" type="submit">Unlock Our Story <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="password-footnote"><span aria-hidden="true">✳</span> Made with love, just for you</p>
+    </div>
+  </section>
+
+  <header class="site-header" hidden>
+    <a class="wordmark" href="#home" aria-label="Ranonety, back to beginning">Ranonety<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#memories">Our story</a>
+      <a href="#letter">A letter</a>
+      <a href="#wishes">2027 wishes</a>
+    </nav>
+    <a class="header-year" href="#wishes">2027 <span>♡</span></a>
+  </header>
+
+  <main hidden>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow">A little love story, just for you</p>
+        <h1 id="hero-title">Ranonety</h1>
+        <p class="hero-subtitle">A New Year, A New Chapter, With You.</p>
+        <p class="hero-arabic" lang="ar" dir="rtl">سنة جديدة بتبدأ… وأجمل حاجة فيها إننا هنبدأها سوا.</p>
+      </div>
+      <a class="scroll-cue" href="#beginning" aria-label="Scroll to our story">
+        <span>Our story</span><i aria-hidden="true"></i>
+      </a>
+      <span class="hero-index" aria-hidden="true">01 — 27</span>
+    </section>
+
+    <section class="beginning section-pad" id="beginning">
+      <div class="section-kicker reveal"><span>01</span><span class="rule"></span><span>The beginning of another year</span></div>
+      <div class="beginning-copy reveal">
+        <p class="eyebrow">To my favorite person</p>
+        <h2>Somehow, every year<br>is brighter <em>with you.</em></h2>
+        <p class="arabic-copy" lang="ar" dir="rtl">سنة ورا سنة، بتفضلي أجمل حكاية وأحنّ مكان لقلبي.</p>
+      </div>
+      <div class="beginning-note reveal">
+        <span class="gold-mark" aria-hidden="true">✳</span>
+        <p>Here’s to all the little moments that became our favorite memories — and all the beautiful ones still waiting for us.</p>
+      </div>
+    </section>
+
+    <section class="portrait-feature" aria-label="A favorite moment">
+      <div class="feature-photo reveal">
+        <img src="images/2.jpg" alt="A favorite moment together" loading="lazy">
+        <span class="photo-corner corner-one" aria-hidden="true"></span>
+        <span class="photo-corner corner-two" aria-hidden="true"></span>
+      </div>
+      <div class="feature-caption reveal">
+        <span class="caption-number">A MOMENT TO KEEP</span>
+        <p class="arabic-copy" lang="ar" dir="rtl">أجمل تفاصيل أيامي كانت معاكي.</p>
+        <span class="caption-rule" aria-hidden="true"></span>
+        <p>Right here, right beside you.</p>
+      </div>
+      <span class="side-note" aria-hidden="true">ALWAYS, IN EVERY CHAPTER</span>
+    </section>
+
+    <section class="memories section-pad" id="memories">
+      <div class="memories-heading reveal">
+        <div class="section-kicker"><span>02</span><span class="rule"></span><span>Pages we’ve written</span></div>
+        <h2>Little things.<br><em>Forever things.</em></h2>
+        <p class="arabic-copy" lang="ar" dir="rtl">كل صورة حكاية، وكل حكاية فيها جزء منك.</p>
+      </div>
+      <div class="memory-layout">
+        <figure class="memory memory-tall reveal">
+          <div class="memory-frame"><img src="images/3.jpg" alt="A moment from our story" loading="lazy"></div>
+          <figcaption><span>01 / US</span><span>Some moments become memories forever.</span></figcaption>
+        </figure>
+        <figure class="memory memory-small memory-offset reveal">
+          <div class="memory-frame"><img src="images/4.jpg" alt="A memory we keep close" loading="lazy"></div>
+          <figcaption><span>02 / ALWAYS</span><span lang="ar" dir="rtl">أجمل تفاصيل أيامي كانت معاكي.</span></figcaption>
+        </figure>
+        <div class="memory-interlude reveal">
+          <span class="gold-mark" aria-hidden="true">✳</span>
+          <p>Every picture<br>has a <em>story.</em></p>
+          <span class="arabic-copy" lang="ar" dir="rtl">وحكايتنا لسه بتبدأ.</span>
+        </div>
+        <figure class="memory memory-wide reveal">
+          <div class="memory-frame"><img src="images/5.jpg" alt="A happy day together" loading="lazy"></div>
+          <figcaption><span>03 / A GOOD DAY</span><span>The kind of day you wish you could fold up and keep.</span></figcaption>
+        </figure>
+        <figure class="memory memory-medium reveal">
+          <div class="memory-frame"><img src="images/6.jpg" alt="A favorite chapter together" loading="lazy"></div>
+          <figcaption><span>04 / MY FAVORITE</span><span>My favorite place is wherever you are.</span></figcaption>
+        </figure>
+        <figure class="memory memory-medium memory-lower reveal">
+          <div class="memory-frame"><img src="images/7.jpg" alt="A little piece of our story" loading="lazy"></div>
+          <figcaption><span>05 / LITTLE JOYS</span><span lang="ar" dir="rtl">ضحكتك بتخلّي كل حاجة أحلى.</span></figcaption>
+        </figure>
+        <figure class="memory memory-small reveal">
+          <div class="memory-frame"><img src="images/8.jpg" alt="A moment worth remembering" loading="lazy"></div>
+          <figcaption><span>06 / TO REMEMBER</span><span>Every picture has a story.</span></figcaption>
+        </figure>
+        <figure class="memory memory-last reveal">
+          <div class="memory-frame"><img src="images/9.jpg" alt="One more memory together" loading="lazy"></div>
+          <figcaption><span>07 / AND MORE</span><span lang="ar" dir="rtl">لسه في حكايات كتير جاية.</span></figcaption>
+        </figure>
+        <figure class="memory memory-final reveal">
+          <div class="memory-frame"><img src="images/10.jpg" alt="A memory to carry into the new year" loading="lazy"></div>
+          <figcaption><span>08 / INTO 2027</span><span>One more year, hand in hand.</span></figcaption>
+        </figure>
+      </div>
+      <p class="memories-end reveal">And still, my favorite memories are the ones we haven’t made yet.</p>
+    </section>
+
+    <section class="letter-section" id="letter">
+      <div class="letter-aside reveal">
+        <div class="section-kicker"><span>03</span><span class="rule"></span><span>A few words from my heart</span></div>
+        <p class="letter-aside-title">For the one<br>I choose <em>always.</em></p>
+        <span class="letter-flower" aria-hidden="true">✳</span>
+      </div>
+      <article class="letter-paper reveal" lang="ar" dir="rtl" aria-label="A letter for Ranonety">
+        <div class="letter-top"><span>MY DEAREST</span><span>01 · 01 · 2027</span></div>
+        <div class="letter-body">
+          <p class="letter-salutation">إلى رنونتي…</p>
+          <p>مع بداية سنة جديدة، حابب أقولك إن وجودك في حياتي من أجمل الحاجات اللي حصلتلي.</p>
+          <p>مش عارف الأيام الجاية مخبّية لينا إيه، لكن كل اللي بتمناه إننا نفضل جنب بعض، نشارك تفاصيلنا، ونفرح بنجاح بعض، ونواجه أي حاجة وإحنا إيدينا في إيد بعض.</p>
+          <p>نفسي السنة دي تكون مليانة ضحك وذكريات جديدة، وأيام حلوة نفتكرها بعد سنين ونبتسم.</p>
+          <p>مش مهم السنة هتكون عاملة إزاي، المهم إنك تكوني فيها.</p>
+          <p class="letter-english" lang="en" dir="ltr">You are my favorite part of every year.</p>
+          <p>كل سنة وإنتِ حبيبتي، وكل سنة وإنتِ رنونتي، ويا رب كل سنة جاية تجمعنا على خير وحب وسعادة.</p>
+          <p class="letter-signoff">بحبك <span aria-label="love">❤️</span></p>
+        </div>
+        <div class="letter-bottom"><span>WITH ALL MY LOVE</span><span class="letter-heart" aria-hidden="true">♡</span></div>
+      </article>
+    </section>
+
+    <section class="music-section" aria-labelledby="music-title">
+      <div class="music-decoration" aria-hidden="true"><span>♪</span></div>
+      <div class="music-content reveal">
+        <div class="section-kicker"><span>04</span><span class="rule"></span><span>Our little soundtrack</span></div>
+        <p class="eyebrow">A song that feels like us</p>
+        <h2 id="music-title" lang="ar" dir="rtl">بحبك آه بحبك ودايب فيكي</h2>
+        <p class="music-artist">Tamer Hosny</p>
+        <button class="music-button" type="button" aria-label="Play song" aria-pressed="false">
+          <span class="play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.8v12.4a.7.7 0 0 0 1.06.6l9.8-6.2a.7.7 0 0 0 0-1.2l-9.8-6.2A.7.7 0 0 0 8 5.8Z"/></svg></span>
+          <span class="pause-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 5.5h3.5v13H7zm6.5 0H17v13h-3.5z"/></svg></span>
+          <span class="music-button-label">Play our song</span>
+        </button>
+        <p class="music-hint">Press play, and let this moment be ours.</p>
+        <p class="music-error" role="status" hidden>The song couldn’t be loaded. Please check that the audio file is available.</p>
+        <audio id="love-song" preload="none">
+          <source src="audio/song.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+    </section>
+
+    <section class="wishes-section section-pad" id="wishes">
+      <div class="wishes-intro reveal">
+        <div class="section-kicker"><span>05</span><span class="rule"></span><span>One hope for every month</span></div>
+        <p class="eyebrow">Twelve little promises to the year ahead</p>
+        <h2>Twelve wishes<br><em>for us.</em></h2>
+        <p class="arabic-copy" lang="ar" dir="rtl">أمنيات صغيرة لسنة كبيرة… نعيشها سوا.</p>
+      </div>
+      <div class="wishes-list">
+        <article class="wish reveal">
+          <button class="wish-toggle" type="button" aria-expanded="false" aria-controls="wish-january">
+            <span class="wish-month">01 <span>JANUARY</span></span><span class="wish-title">A Beautiful Beginning</span><span class="wish-plus" aria-hidden="true"></span>
+          </button>
+          <div class="wish-content" id="wish-january" hidden><p lang="ar" dir="rtl">يا رب تكون بداية سنة مليانة حب وطمأنينة، ونفضل دايمًا سبب في سعادة بعض.</p></div>
+        </article>
+        <article class="wish reveal">
+          <button class="wish-toggle" type="button" aria-expanded="false" aria-controls="wish-february">
+            <span class="wish-month">02 <span>FEBRUARY</span></span><span class="wish-title">More Love</span><span class="wish-plus" aria-hidden="true"></span>
+          </button>
+          <div class="wish-content" id="wish-february" hidden><p lang="ar" dir="rtl">يا رب حبنا يكبر كل يوم، ونفضل نختار بعض مهما الأيام اتغيرت.</p></div>
+        </article>
+        <article class="wish reveal">
+          <button class="wish-toggle" type="button" aria-expanded="false" aria-controls="wish-march">
+            <span class="wish-month">03 <span>MARCH</span></span><span class="wish-title">Shared Dreams</span><span class="wish-plus" aria-hidden="true"></span>
+          </button>
+          <div class="wish-content" id="wish-march" hidden><p lang="ar" dir="rtl">يا رب نحقق أحلامنا واحدة واحدة، ونشوف تعبنا بيتحول لفرحة ونجاح.</p></div>
+        </article>
+        <article class="wish reveal">
+          <button class="wish-toggle" type="button" aria-expanded="false" aria-controls="wish-april">
+            <span class="wish-month">04 <span>APRIL</span></span><span class="wish-title">Happiness</span><span class="wish-plus" aria-hidden="true"></span>
+          </button>
+          <div class="wish-content" id="wish-april" hidden><p lang="ar" dir="rtl">يا رب الضحكة متفارقش وشك، وأكون دايمًا سبب في ابتسامتك.</p></div>
+        </article>
+        <article class="wish reveal">
+          <button class="wish-toggle" type="button" aria-expanded="false" aria-controls="wish-may">
+            <span class="wish-month">05 <span>MAY</span></span><span class="wish-title">Beautiful Memories</span><span class="wish-plus" aria-hidden="true"></span>
+          </button>
+          <div class="wish-content" id="wish-may" hidden><p lang="ar" dir="rtl">يا رب نعيش أيام حلوة كتير، ونصنع ذكريات نفتكرها طول عمرنا.</p></div>
+        </article>
+        <article class="wish reveal">
+          <button class="wish-toggle" type="button" aria-expanded="false" aria-controls="wish-june">
+            <span class="wish-month">06 <span>JUNE</span></span><span class="wish-title">Success Together</span><span class="wish-plus" aria-hidden="true"></span>
+          </button>
+          <div class="wish-content" id="wish-june" hidden><p lang="ar" dir="rtl">يا رب أشوفك دايمًا ناجحة ومبسوطة، ونفضل نشجع بعض في كل خطوة.</p></div>
+        </article>
+        <article class="wish reveal">
+          <button class="wish-toggle" type="button" aria-expanded="false" aria-controls="wish-july">
+            <span class="wish-month">07 <span>JULY</span></span><span class="wish-title">Together Forever</span><span class="wish-plus" aria-hidden="true"></span>
+          </button>
+          <div class="wish-content" id="wish-july" hidden><p lang="ar" dir="rtl">يا رب مهما الحياة خدتنا في طرق مختلفة، نفضل إيدينا في إيد بعض.</p></div>
+        </article>
+        <article class="wish wish-august reveal">
+          <button class="wish-toggle" type="button" aria-expanded="false" aria-controls="wish-august">
+            <span class="wish-month">08 <span>AUGUST</span></span><span class="wish-title">Our Wedding Dream 💍</span><span class="wish-plus" aria-hidden="true"></span>
+          </button>
+          <div class="wish-content" id="wish-august" hidden>
+            <p lang="ar" dir="rtl">يا رب يكون شهر 8 بداية أجمل فصل في حكايتنا، وأشوفك فيه عروستي، ونبدأ حياتنا سوا، ويكون فرحنا اليوم اللي استنيناه وحلمنا بيه. يا رب تجمعنا في بيت واحد على الحب والمودة والرحمة.</p>
+            <p class="wish-english" lang="en" dir="ltr">"One day, I'll call you my wife, and that day will be my favorite memory."</p>
+          </div>
+        </article>
+        <article class="wish reveal">
+          <button class="wish-toggle" type="button" aria-expanded="false" aria-controls="wish-september">
+            <span class="wish-month">09 <span>SEPTEMBER</span></span><span class="wish-title">Our New Home</span><span class="wish-plus" aria-hidden="true"></span>
+          </button>
+          <div class="wish-content" id="wish-september" hidden><p lang="ar" dir="rtl">يا رب بيتنا يكون مليان حب وراحة وضحك، ونلاقي في بعض دايمًا الأمان والسند.</p></div>
+        </article>
+        <article class="wish reveal">
+          <button class="wish-toggle" type="button" aria-expanded="false" aria-controls="wish-october">
+            <span class="wish-month">10 <span>OCTOBER</span></span><span class="wish-title">Peace &amp; Comfort</span><span class="wish-plus" aria-hidden="true"></span>
+          </button>
+          <div class="wish-content" id="wish-october" hidden><p lang="ar" dir="rtl">يا رب يبعد عننا كل زعل، ويرزقنا راحة البال والرضا.</p></div>
+        </article>
+        <article class="wish reveal">
+          <button class="wish-toggle" type="button" aria-expanded="false" aria-controls="wish-november">
+            <span class="wish-month">11 <span>NOVEMBER</span></span><span class="wish-title">Endless Memories</span><span class="wish-plus" aria-hidden="true"></span>
+          </button>
+          <div class="wish-content" id="wish-november" hidden><p lang="ar" dir="rtl">يا رب كل يوم يعدي علينا يسيب ذكرى حلوة تستاهل تتحكي.</p></div>
+        </article>
+        <article class="wish reveal">
+          <button class="wish-toggle" type="button" aria-expanded="false" aria-controls="wish-december">
+            <span class="wish-month">12 <span>DECEMBER</span></span><span class="wish-title">A Lifetime Together</span><span class="wish-plus" aria-hidden="true"></span>
+          </button>
+          <div class="wish-content" id="wish-december" hidden><p lang="ar" dir="rtl">يا رب نكون بنستقبل سنة جديدة وإحنا سوا، ونبص ورا ونحمد ربنا على كل خطوة جمعتنا.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="closing-glow" aria-hidden="true"></div>
+      <div class="closing-content reveal">
+        <span class="closing-star" aria-hidden="true">✳</span>
+        <p class="eyebrow">And the story goes on</p>
+        <h2 id="closing-title" lang="ar" dir="rtl">سنة جديدة…<br>وحكاية أجمل.</h2>
+        <p class="closing-english">One Love, One Story, A Thousand Beautiful Memories.</p>
+        <span class="closing-rule" aria-hidden="true"></span>
+        <p class="closing-dedication" lang="ar" dir="rtl">كل سنة وإنتِ معايا يا <span dir="ltr">Ranonety</span> 🤍</p>
+        <span class="closing-year">WITH YOU, INTO 2027</span>
+      </div>
+      <a class="back-top" href="#home" aria-label="Back to the beginning">↑</a>
+    </section>
+  </main>
+</body>
+</html>
